@@ -1,4 +1,12 @@
-# Group Chat Room
+# TCP Group Chat Room
+
+| Name | Enrollment |
+|---|---|
+| Ibtesam Haider Cheema | 02-136232-020 |
+| Muhammad Umar Aftab | Team member |
+| Usman Qureshi | Team member |
+
+BS Artificial Intelligence, Bahria University Karachi Campus · **[Project report (PDF)](<TCP Group Chat Room - Ibtesam Haider Cheema - 02-136232-020.pdf>)**
 
 A multi-user chat over TCP, written in C# and .NET 8: a multithreaded console
 server and a Windows Forms client. Final project for the Parallel and Distributed
